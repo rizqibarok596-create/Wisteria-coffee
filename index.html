@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisteria Coffee Space & etc. | Pure Elegance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --white: #ffffff;
+            --off-white: #fafafa;
+            --dark: #1a1a1a;
+            --gray: #757575;
+            --glass: rgba(255, 255, 255, 0.6);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--white);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 25px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--gray);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=2070') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 10%;
+        }
+
+        .hero-content {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            padding: 50px;
+            border-radius: 2px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            max-width: 800px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .hero-content h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: var(--dark);
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            background: #444;
+            transform: translateY(-3px);
+        }
+
+        /* --- Philosophy Section --- */
+        .philosophy {
+            padding: 100px 10%;
+            text-align: center;
+            background-color: var(--white);
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .philosophy-text {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+
+        /* --- Grid Section --- */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 50px 10%;
+            background-color: var(--off-white);
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px;
+            text-align: center;
+            border: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--dark);
+        }
+
+        .service-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            padding: 50px 10%;
+            border-top: 1px solid #eee;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--gray);
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            nav ul { display: none; } /* Mobile menu logic can be added later */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Wisteria</div>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">THE BREW</a></li>
+            <li><a href="#">SPACE & ETC</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Kemurnian di Setiap Seduhan.</h1>
+            <p>Wisteria adalah kanvas kosong bagi pikiran Anda. Nikmati harmoni antara kopi berkualitas tinggi dan ruang yang dirancang untuk kejernihan.</p>
+            <a href="#" class="btn">Lihat Menu Hari Ini</a>
+        </div>
+    </section>
+
+    <section class="philosophy">
+        <h2 class="section-title">Filosofi Kami</h2>
+        <p class="philosophy-text">
+            Wisteria hadir untuk menyatukan dedikasi seorang barista dengan kenyamanan ruang yang tak terbatas. 
+            Setiap seduhan adalah cerita tentang asal-usul, ketelitian, dan koneksi.
+        </p>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Precision Brewing</h3>
+            <p>Eksplorasi rasa dari biji kopi pilihan yang dikurasi khusus oleh tim barista bersertifikat kami.</p>
+        </div>
+        <div class="service-card">
+            <h3>Creative Space</h3>
+            <p>Area minimalis yang tenang, dirancang untuk mendukung fokus kerja maupun kolaborasi kreatif Anda.</p>
+        </div>
+        <div class="service-card">
+            <h3>Curated Goods</h3>
+            <p>Membawa pulang pengalaman Wisteria melalui koleksi biji kopi (beans) dan merchandise eksklusif.</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 WISTERIA COFFEE SPACE & ETC. ALL RIGHTS RESERVED.
+    </footer>
+
+</body>
+</html>
